@@ -33,6 +33,7 @@ O projeto foi dividido em quatro etapas ao longo da disciplina:
 - `AV-2/`: modelagem do banco de dados relacional, scripts SQL (DDL e DML) e testes com dados reais do certificado 00091/2026.
 - `AV-3/`: implementação das classes em Python com Programação Orientada a Objetos (`04_classes.py`), script de validação (`05_main.py`), documentação técnica e `Dockerfile`.
 - `AV-4/`: aplicação final integrada (`07_gerador_certificado.py`) com interface gráfica em Tkinter, gerador de PDF, script de compilação (`build_script.bat`), executável Windows (`Schulz_Calibracao.exe`) e manual do usuário (`08_mvp_final_manual.md`).
+- `AV-5/`: apresentação do pitch técnico-comercial (`09_pitch_schulz.pdf` e `.pptx`), roteiro de narração e ficha de entrega (`10_roteiro_pitch_video.md`).
 
 ## Tecnologias utilizadas
 
@@ -75,3 +76,7 @@ Não precisa ter Python instalado na máquina:
 ### Gerar o executável novamente (build)
 
 Caso altere o código-fonte e precise atualizar o `.exe`, execute o arquivo `build_script.bat` dentro da pasta `AV-4/`. Ele instala as bibliotecas necessárias e gera o novo `Schulz_Calibracao.exe` automaticamente.
+
+## Demonstração em vídeo (AV05)
+
+Vídeo demonstrativo do projeto e execução prática da aplicação: https://youtu.be/6m_hBfkiez4
